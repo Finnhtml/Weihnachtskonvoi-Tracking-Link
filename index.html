@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link senden</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #121212, #1e1e1e);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    form {
+      background: #2b2b2b;
+      padding: 2rem;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      background: #3a3a3a;
+      color: #fff;
+    }
+    input:focus {
+      outline: 2px solid #00bfff;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #00bfff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #0099cc;
+    }
+    footer {
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 0.8rem;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <form action="https://formspree.io/f/xovpjvjw" method="POST">
+    <h1>Link senden</h1>
+
+    <label for="link">Link eingeben:</label>
+    <input type="url" id="link" name="message" placeholder="https://..." required />
+
+    <button type="submit">Absenden</button>
+    <footer>Gesendet über Formspree</footer>
+  </form>
+</body>
+</html>
